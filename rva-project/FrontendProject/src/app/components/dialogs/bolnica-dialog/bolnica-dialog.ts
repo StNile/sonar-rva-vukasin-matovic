@@ -24,7 +24,7 @@ export class BolnicaDialogComponent {
     @Inject(MAT_DIALOG_DATA) public data: Bolnica,
   ) {}
   private validacija(): boolean {
-    if (isNaN(Number(this.data.budzet))) {
+    if (Number.isNaN(Number(this.data.budzet))) {
       this.snackBar.open('Budžet mora biti broj!', 'Ok', { duration: 2500 });
       return false;
     }
