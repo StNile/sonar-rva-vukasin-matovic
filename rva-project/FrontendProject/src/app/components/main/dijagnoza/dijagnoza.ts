@@ -31,7 +31,7 @@ export class DijagnozaComponent implements OnInit, AfterViewInit {
     this.dataSource.paginator = this.paginator;
   }
   ngOnInit(): void {
-    // this.loadData();
+    this.loadData();
   }
   public loadData(): void {
     this.service.getAllDijagnozas().subscribe({
